@@ -1,0 +1,5 @@
+# Cấu hình GitHub Linguist để kho lưu trữ hiển thị 100% ngôn ngữ C#
+*.cs linguist-detectable=true
+*.sql linguist-detectable=false
+Images/** linguist-documentation
+Database/** linguist-documentation
